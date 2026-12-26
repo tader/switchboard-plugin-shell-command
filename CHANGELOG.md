@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0](https://github.com/tader/switchboard-plugin-shell-command/compare/v2.0.0...v2.1.0) (2026-12-26)
+
+
+### Features
+
+* run fixed commands only through approved host connections ([#4](https://github.com/tader/switchboard-plugin-shell-command/issues/4)) ([a83f175](https://github.com/tader/switchboard-plugin-shell-command/commit/a83f175d01527c616d9dc06fc7efd06fce94b6be))
+
 ## [2.0.0](https://github.com/tader/switchboard-plugin-shell-command/compare/v1.0.0...v2.0.0) (2026-10-09)
 
 
