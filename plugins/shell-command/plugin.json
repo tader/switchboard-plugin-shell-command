@@ -4,19 +4,13 @@
   "version": "2.1.0",
   "description": "Run a fixed shell command through a connection on this machine.",
   "icon": "icon.svg",
-  "permissions": {
-    "version": 1,
-    "required": [
-      {
-        "type": "program",
-        "name": "command",
-        "repository": "tader/switchboard-plugin-shell-command",
-        "actions": [
-          "run"
-        ],
-        "fixedCommand": true
-      }
-    ],
-    "optional": []
-  }
+  "settings": [
+    {
+      "key": "enabled",
+      "label": "Allow shell commands",
+      "type": "boolean",
+      "default": false,
+      "description": "Local users can create fixed commands with the Switchboard process's filesystem permissions."
+    }
+  ]
 }
