@@ -1,7 +1,7 @@
 {
   "id": "shell-command",
   "name": "Shell command",
-  "version": "2.1.0",
+  "version": "3.0.0",
   "description": "Run a fixed shell command through a connection on this machine.",
   "icon": "icon.svg",
   "settings": [
