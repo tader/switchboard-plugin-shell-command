@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.0.0](https://github.com/tader/switchboard-plugin-shell-command/compare/v2.1.0...v3.0.0) (2026-12-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* restore the classic plugin implementation for the pre-isolation runtime ([#6](https://github.com/tader/switchboard-plugin-shell-command/issues/6))
+
+### Features
+
+* restore the classic plugin implementation for the pre-isolation runtime ([#6](https://github.com/tader/switchboard-plugin-shell-command/issues/6)) ([312da78](https://github.com/tader/switchboard-plugin-shell-command/commit/312da78d9a8102551959708fd674b7c4e039f34d))
+
 ## [2.1.0](https://github.com/tader/switchboard-plugin-shell-command/compare/v2.0.0...v2.1.0) (2026-12-26)
 
 
